@@ -23,7 +23,7 @@ export async function searchWithSources(query, timeoutMs, sources) {
     log(`Search: "${query}" sources=[${sources.join(",")}] (timeout: ${timeoutMs}ms)`);
     return runSearch(query, timeoutMs, sources);
 }
-// ADDED 2026-12-01 (thread continuation, at Samuel's direction): continue an
+// ADDED 2026-12-01 (thread continuation): continue an
 // EXISTING Perplexity thread instead of starting a new one. Opens the thread
 // URL in the server's signed-in session, posts the follow-up into the same
 // thread, and returns only the NEW answer. The thread must belong to the
