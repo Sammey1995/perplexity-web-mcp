@@ -8,7 +8,7 @@ The folder `patched-dist/` holds drop-in replacements for the npm package's buil
 
 | File | Replaces | SHA-256 |
 |---|---|---|
-| patched-dist/search.js | node_modules/perplexity-web-mcp/dist/search.js | 19de69e32cabea661128343494f3d790291c8e8af8ba2d392b9de98aab8194cb |
+| patched-dist/search.js | node_modules/perplexity-web-mcp/dist/search.js | be7cf29192b58bb574e266d5c11c43efd40784cba9072d6c5a5b8bf57be71dc0 |
 | patched-dist/index.js | node_modules/perplexity-web-mcp/dist/index.js | 1e6150ea33aa42033548fab25f0ac39e83703ae99e984cc71dc4169f63eb82cc |
 
 To use: install perplexity-web-mcp@1.1.1 from npm as usual, then copy these two files over the package's dist/search.js and dist/index.js. (Any reinstall from npm restores the broken stock files — re-copy afterwards.)
